@@ -2,11 +2,11 @@
 
 Undergraduate at Sogang University · Philosophy & Computer Science and Engineering
 
-[Graph RAG](#graph-rag) · [Persona Studio](#persona-studio) · [Streetscape Sensing](#streetscape-sensing) · [Lecture Study Agent](#lecture-study-agent) · [Gravitask](#gravitask)
-
 ## Selected Projects
 
-### Graph RAG
+<a name="graph-rag"></a>
+
+### Graph RAG 근거 제시 방식 비교
 
 Graph RAG에서 **검색된 근거를 답변 생성용 프롬프트에 넣는 방식**이 정답률에 미치는 영향을 살폈습니다. [실험 결과표](docs/graph-rag.md)
 
