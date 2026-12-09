@@ -4,9 +4,7 @@ Undergraduate at Sogang University · Philosophy & Computer Science and Engineer
 
 ## Selected Projects
 
-### AI@Sogang
-
-#### Persona Studio
+### Persona Studio
 
 캐릭터의 성격과 말투가 1:1 채팅, 방송, 게임에서도 이어지는 AI 캐릭터를 만드는 프로젝트입니다. 치지직 채팅을 연결한 방송 대화실을 추가했고, 여러 시청자가 참여하는 실시간 대화에 캐릭터의 기억을 적용하는 방식은 검토 중입니다. [구현 및 검증 PR #32](https://github.com/AI-SOGANG-HGHG/Open-LLM-VTuber/pull/32)
 
@@ -19,7 +17,7 @@ Undergraduate at Sogang University · Philosophy & Computer Science and Engineer
 
 <a name="graph-rag"></a>
 
-#### Graph RAG 근거 제시 방식 비교
+### Graph RAG 근거 제시 방식 비교
 
 Graph RAG에서 **검색된 근거를 답변 생성용 프롬프트에 넣는 방식**이 정답률에 미치는 영향을 살폈습니다. [실험 결과표](docs/graph-rag.md)
 
