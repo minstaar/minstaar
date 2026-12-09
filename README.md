@@ -57,26 +57,26 @@ SegFormer로 건물·도로·녹지 등이 이미지에서 차지하는 면적 �
 
 ### Lecture Study Agent
 
-강의 오디오를 슬라이드에 맞춰 노트를 만드는 로컬 MCP 도구입니다. 공개 강의에서 에이전트 보정 후 올바르게 연결된 구간이 **32/45에서 43/45로** 늘었습니다. [공개 데모](https://github.com/minstaar/lecture-study-agent/blob/main/docs/demo/ocw-6.0001-lec01/README.md)
+강의 녹음과 PDF 슬라이드를 연결해 **발화 시각과 원문 인용이 붙은 복습 노트**를 만드는 로컬 MCP 도구입니다. [완성 노트](https://github.com/minstaar/lecture-study-agent/blob/main/docs/demo/ocw-6.0001-lec01/study_notes.md) · [프로젝트 README](https://github.com/minstaar/lecture-study-agent)
 
 <details>
-<summary>노트 생성과 슬라이드 검증</summary>
+<summary>자동 정렬과 에이전트 보정</summary>
 
-강의 오디오와 슬라이드를 연결해 원문 인용과 시간이 붙은 노트를 만드는 로컬 MCP 도구입니다. 오디오를 전사해 PDF 슬라이드와 맞추고, Claude Code나 Codex에서 필요한 구간을 다시 전사하거나 노트로 정리할 수 있게 만들었습니다.
+Whisper 전사를 약 20초씩 나누고 각 구간과 슬라이드 텍스트의 유사도를 계산합니다. 여러 장을 건너뛰거나 이전 장으로 돌아가는 연결에 비용을 주고, Viterbi 방식의 동적 계획법으로 강의 전체에서 점수가 가장 높은 슬라이드 순서를 찾습니다. MIT OCW 3개 강의의 385개 구간에서 기준 라벨과 일치한 비율은 구간별 유사도만 썼을 때 **56.1%**, 진행 순서를 반영했을 때 **76.4%**였습니다. [자동 정렬 평가](https://github.com/minstaar/lecture-study-agent/blob/main/docs/results/align.md)
 
-공개 MIT 강의의 기준 슬라이드를 영상 프레임과 대조해 검증했습니다. 약 16분 중 평가한 45개 구간에서 슬라이드를 올바르게 연결한 구간이 **자동 32개에서 에이전트 수정 후 43개**로 늘었습니다.
+Claude Code나 Codex는 로컬 MCP 도구로 전사와 슬라이드를 읽고, 어긋난 연결이나 구간 경계를 고친 뒤 노트를 작성합니다. MCP 서버는 인용이 전사문에 있는지 확인합니다. 공개 데모에서 영상으로 슬라이드를 확인한 15개 구간 중 올바르게 연결된 구간은 자동 정렬 **6개**에서 두 에이전트가 각각 보정한 뒤 **14개**로 늘었습니다. [공개 데모와 실행 기록](https://github.com/minstaar/lecture-study-agent/blob/main/docs/demo/ocw-6.0001-lec01/README.md)
 
 </details>
 
 ### Gravitask
 
-마감을 한 줄로 입력하고 같은 시간축에서 확인하는 Windows 바탕화면 위젯입니다. [화면과 다운로드](https://github.com/minstaar/gravitask)
+업무·학업·생활처럼 주제별로 나눈 할 일을 **하나의 시간축에 마감 순서대로 표시하는 Windows 바탕화면 위젯**입니다. 마감이 다가오면 카드가 공통 마감선 쪽으로 내려오고, 기한이 지나면 선 아래에 표시됩니다. [화면과 다운로드](https://github.com/minstaar/gravitask)
 
 <details>
 <summary>한국어 입력과 일정 연동</summary>
 
-`서류 제출 내일 오후 6시`처럼 적으면 제목과 마감을 나눠 카드로 표시합니다.
+`서류 제출 내일 오후 6시`처럼 한 줄을 입력하면 제목과 마감 시각을 나눠 카드로 만듭니다. `매주 금요일 오전 9시 세차`나 `매월 1일 월세`처럼 적으면 반복 할 일의 다음 회차가 표시됩니다. Google 캘린더나 iCloud 캘린더의 iCal(ICS) 주소를 추가하면, 해당 캘린더에 등록한 수업이나 회의도 직접 입력한 할 일과 함께 볼 수 있습니다.
 
-한국어 날짜 입력과 반복 일정을 시간축에 연결하고, iCal 구독 일정도 함께 표시합니다. Tauri와 Svelte로 만든 Windows x64 앱을 GitHub Releases에 배포했습니다.
+[설계 노트](https://github.com/minstaar/gravitask/blob/main/DESIGN.md) · [Windows 릴리스](https://github.com/minstaar/gravitask/releases/latest)
 
 </details>
