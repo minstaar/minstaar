@@ -6,7 +6,7 @@ Undergraduate at Sogang University · Philosophy & Computer Science and Engineer
 
 ### Persona Studio
 
-캐릭터의 성격과 말투가 1:1 채팅, 방송, 게임에서도 이어지는 AI 캐릭터를 만드는 프로젝트입니다. 치지직 채팅을 연결한 방송 대화실을 추가했고, 여러 시청자가 참여하는 실시간 대화에 캐릭터의 기억을 적용하는 방식은 검토 중입니다. [구현 및 검증 PR #32](https://github.com/AI-SOGANG-HGHG/Open-LLM-VTuber/pull/32)
+캐릭터의 성격과 말투가 1:1 채팅, 방송, 게임에서도 이어지는 AI 캐릭터를 만드는 프로젝트입니다. 치지직 채팅을 연결한 방송 대화실을 추가했고, 여러 시청자가 참여하는 실시간 대화에 캐릭터의 기억을 적용하는 방식은 검토 중입니다. [1:1 대화 설계와 검증](docs/persona-studio.md)
 
 <details>
 <summary>기억 검색과 행동 규칙</summary>
