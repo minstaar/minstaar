@@ -68,15 +68,17 @@ Claude Code나 Codex는 로컬 MCP 도구로 전사와 슬라이드를 읽고, �
 
 </details>
 
-### Gravitask
+### GravityDue
 
-업무·학업·생활처럼 주제별로 나눈 할 일을 **하나의 시간축에 마감 순서대로 표시하는 Windows 바탕화면 위젯**입니다. 마감이 다가오면 카드가 공통 마감선 쪽으로 내려오고, 기한이 지나면 선 아래에 표시됩니다. [화면과 다운로드](https://github.com/minstaar/gravitask)
+업무·학업·생활처럼 주제별로 나눈 할 일을 **하나의 시간축에 마감 순서대로 표시하는 Windows 바탕화면 위젯**입니다. 마감이 다가오면 카드가 공통 마감선 쪽으로 내려오고, 기한이 지나면 선 아래에 표시됩니다.
+
+[Microsoft Store에서 무료 설치](https://apps.microsoft.com/detail/9p6pjjl1zndd?hl=ko-KR&gl=KR) · [GitHub 저장소](https://github.com/minstaar/gravitydue)
 
 <details>
 <summary>한국어 입력과 일정 연동</summary>
 
 `서류 제출 내일 오후 6시`처럼 한 줄을 입력하면 제목과 마감 시각을 나눠 카드로 만듭니다. `매주 금요일 오전 9시 세차`나 `매월 1일 월세`처럼 적으면 반복 할 일의 다음 회차가 표시됩니다. Google 캘린더나 iCloud 캘린더의 iCal(ICS) 주소를 추가하면, 해당 캘린더에 등록한 수업이나 회의도 직접 입력한 할 일과 함께 볼 수 있습니다.
 
-[설계 노트](https://github.com/minstaar/gravitask/blob/main/DESIGN.md) · [Windows 릴리스](https://github.com/minstaar/gravitask/releases/latest)
+[설계 노트](https://github.com/minstaar/gravitydue/blob/main/DESIGN.md) · [Windows 릴리스](https://github.com/minstaar/gravitydue/releases/latest)
 
 </details>
